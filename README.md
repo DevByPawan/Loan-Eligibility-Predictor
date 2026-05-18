@@ -25,6 +25,14 @@ Machine Learning based web application that predicts whether a loan should be ap
 - Education
 - Employment Status
 
+## 📸 Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### REsult Page
+![Result Page](screenshots/result.png)
+
 ## ⚙️ How to Run
 
 1. Clone repository
